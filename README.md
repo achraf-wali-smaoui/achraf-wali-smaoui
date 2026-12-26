@@ -1,6 +1,6 @@
 # Achraf Wali | AI Engineer & PhD Researcher
 
-I work on machine learning and scientific software, with a focus on reliable sequential models, explainable AI, and reproducible evaluation.
+I work on machine learning and scientific software. My research interests include sequential decision-making, explainable AI, and how to make model evaluation reproducible.
 
 ## Selected projects
 
@@ -10,7 +10,7 @@ I work on machine learning and scientific software, with a focus on reliable seq
 - [Multi-agent AI framework](https://github.com/achraf-wali-smaoui/multi-agent-ai-framework): a deterministic coordinator that filters timestamped specialist inputs and can abstain.
 - [AI data quality pipeline](https://github.com/achraf-wali-smaoui/ai-data-quality-pipeline): UTC timestamp, cadence, and measurement checks without filling missing observations.
 
-These standalone examples use generated data or small authored fixtures. They are not reproductions of the research systems in the papers below.
+The projects run on generated data or small fixtures. They are separate from the research systems described in the publications.
 
 ## Selected coauthored work
 
